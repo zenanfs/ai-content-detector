@@ -13,7 +13,7 @@ from transformers import (
 )
 
 # se define el modelo base DistilBERT
-MODELO_BASE = "distilbert-base-uncased"
+MODELO_BASE = "distilbert-base-multilingual-cased"
 RUTA_DATOS = "data/dataset_limpio.parquet"
 CARPETA_SALIDA = "models/detector_v1"
 
