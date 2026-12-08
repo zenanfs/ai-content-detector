@@ -3,6 +3,6 @@ __pycache__/
 *.pyc
 data/*.csv
 data/*.parquet
-models/*.bin
-models/*.safetensors
+models/
+resultados_temp/
 .env
